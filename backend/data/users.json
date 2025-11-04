@@ -1,0 +1,5 @@
+[
+  { "username": "doctor1", "password": "pass123" },
+  { "username": "nurse2", "password": "medcare" },
+  { "username": "admin", "password": "admin123" }
+]
